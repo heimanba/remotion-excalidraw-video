@@ -5,10 +5,12 @@ Excalidraw PostProcess Script
 
 Usage:
     python postprocess.py <file.excalidraw> [--dry-run] [--verbose]
+    python postprocess.py <directory> [--dry-run] [--verbose]  # 批量处理目录下所有 .excalidraw 文件
     
 Options:
     --dry-run   只检测问题，不修复
     --verbose   显示详细信息
+    --backup    修改前备份原文件（生成 .excalidraw.bak）
 """
 
 import json
@@ -108,8 +110,10 @@ STYLE_TONE_ROUGHNESS: dict[str, int] = {
 # 不参与调色板映射的颜色
 PASSTHROUGH_COLORS = {"transparent", "#ffffff", "#000000", ""}
 
-# 颜色映射最大 RGB 距离阈值，超过则视为有意使用的非调色板色
-MAX_STYLE_COLOR_DISTANCE = 120
+# 颜色映射最大 LAB 距离阈值（CIE76），超过则视为有意使用的非调色板色
+# LAB 空间中 Delta E < 2.3 人眼难以分辨，> 5 明显可感知
+# 设为 40 允许一定的色彩偏差但不会误修差异明显的颜色
+MAX_STYLE_COLOR_DISTANCE = 40
 
 # 暗色亮度阈值（填充亮度低于此值视为深色 UI 元素，跳过）
 DARK_FILL_LUMINANCE = 60
@@ -238,8 +242,43 @@ def hex_to_rgb(hex_color: str) -> tuple[int, int, int] | None:
         return None
 
 
+def rgb_to_lab(rgb: tuple[int, int, int]) -> tuple[float, float, float]:
+    """Convert RGB to CIE LAB color space for perceptually accurate color comparison.
+    
+    LAB 色彩空间更符合人眼感知，在这个空间中计算距离比 RGB 更准确。
+    """
+    # RGB to XYZ (sRGB with D65 illuminant)
+    r, g, b = rgb[0] / 255.0, rgb[1] / 255.0, rgb[2] / 255.0
+    
+    # Apply gamma correction
+    r = ((r + 0.055) / 1.055) ** 2.4 if r > 0.04045 else r / 12.92
+    g = ((g + 0.055) / 1.055) ** 2.4 if g > 0.04045 else g / 12.92
+    b = ((b + 0.055) / 1.055) ** 2.4 if b > 0.04045 else b / 12.92
+    
+    # Convert to XYZ
+    x = (r * 0.4124564 + g * 0.3575761 + b * 0.1804375) / 0.95047
+    y = (r * 0.2126729 + g * 0.7151522 + b * 0.0721750) / 1.00000
+    z = (r * 0.0193339 + g * 0.1191920 + b * 0.9503041) / 1.08883
+    
+    # XYZ to LAB
+    def f(t: float) -> float:
+        return t ** (1/3) if t > 0.008856 else (7.787 * t) + (16 / 116)
+    
+    L = (116 * f(y)) - 16
+    a = 500 * (f(x) - f(y))
+    b_val = 200 * (f(y) - f(z))
+    
+    return (L, a, b_val)
+
+
 def color_distance(c1: tuple[int, int, int], c2: tuple[int, int, int]) -> float:
-    return ((c1[0] - c2[0]) ** 2 + (c1[1] - c2[1]) ** 2 + (c1[2] - c2[2]) ** 2) ** 0.5
+    """Calculate perceptual color distance using CIE76 formula in LAB space.
+    
+    比简单的 RGB 欧氏距离更符合人眼感知。
+    """
+    lab1 = rgb_to_lab(c1)
+    lab2 = rgb_to_lab(c2)
+    return ((lab1[0] - lab2[0]) ** 2 + (lab1[1] - lab2[1]) ** 2 + (lab1[2] - lab2[2]) ** 2) ** 0.5
 
 
 def perceived_luminance(rgb: tuple[int, int, int]) -> float:
@@ -1465,15 +1504,26 @@ def normalize_animate_orders(elements: list[dict], report: PostProcessReport, dr
     return elements
 
 
+import shutil
+
+
 def postprocess(
     file_path: str,
     dry_run: bool = False,
     verbose: bool = False,
     target_resolution: tuple[int, int] | None = (1920, 1080),
     visual_spec_path: str | None = None,
+    backup: bool = False,
 ) -> PostProcessReport:
     """执行后处理。visual_spec_path 为 None 时自动从目录结构探测 visual-spec.md。"""
     report = PostProcessReport(file_path=file_path)
+    
+    # 备份原文件
+    if backup and not dry_run:
+        backup_path = file_path + ".bak"
+        shutil.copy2(file_path, backup_path)
+        if verbose:
+            print(f"[backup] 已备份到: {backup_path}")
     
     # 读取文件
     with open(file_path, "r", encoding="utf-8") as f:
@@ -1581,9 +1631,10 @@ def main():
     parser = argparse.ArgumentParser(
         description="校验并自动修复 Excalidraw 文件中的常见渲染问题"
     )
-    parser.add_argument("file", help="要处理的 .excalidraw 文件路径")
+    parser.add_argument("path", help="要处理的 .excalidraw 文件或目录路径")
     parser.add_argument("--dry-run", action="store_true", help="只检测问题，不修复")
     parser.add_argument("--verbose", "-v", action="store_true", help="显示详细信息")
+    parser.add_argument("--backup", action="store_true", help="修改前备份原文件（生成 .excalidraw.bak）")
     parser.add_argument(
         "--target-resolution",
         default="1920x1080",
@@ -1597,13 +1648,23 @@ def main():
     
     args = parser.parse_args()
     
-    file_path = Path(args.file)
-    if not file_path.exists():
-        print(f"错误: 文件不存在 - {file_path}")
+    input_path = Path(args.path)
+    if not input_path.exists():
+        print(f"错误: 路径不存在 - {input_path}")
         sys.exit(1)
     
-    if not file_path.suffix == ".excalidraw":
-        print(f"警告: 文件扩展名不是 .excalidraw - {file_path}")
+    # 收集要处理的文件
+    files_to_process: list[Path] = []
+    if input_path.is_dir():
+        files_to_process = list(input_path.glob("**/*.excalidraw"))
+        if not files_to_process:
+            print(f"警告: 目录中没有找到 .excalidraw 文件 - {input_path}")
+            sys.exit(0)
+        print(f"找到 {len(files_to_process)} 个 .excalidraw 文件")
+    else:
+        if input_path.suffix != ".excalidraw":
+            print(f"警告: 文件扩展名不是 .excalidraw - {input_path}")
+        files_to_process = [input_path]
     
     try:
         target_resolution: tuple[int, int] | None
@@ -1612,22 +1673,41 @@ def main():
         else:
             target_resolution = parse_target_resolution(args.target_resolution)
 
-        report = postprocess(
-            str(file_path),
-            dry_run=args.dry_run,
-            verbose=args.verbose,
-            target_resolution=target_resolution,
-            visual_spec_path=args.visual_spec,
-        )
-        print_report(report, verbose=args.verbose)
+        # 批量处理并汇总结果
+        total_issues_found = 0
+        total_issues_fixed = 0
+        has_unfixed = False
         
-        # 返回码: 0=无问题, 1=有问题但已修复, 2=有问题未修复
-        if report.issues_found == 0:
-            sys.exit(0)
-        elif report.issues_fixed == report.issues_found:
-            sys.exit(0)
-        else:
+        for file_path in files_to_process:
+            report = postprocess(
+                str(file_path),
+                dry_run=args.dry_run,
+                verbose=args.verbose,
+                target_resolution=target_resolution,
+                visual_spec_path=args.visual_spec,
+                backup=args.backup,
+            )
+            print_report(report, verbose=args.verbose)
+            total_issues_found += report.issues_found
+            total_issues_fixed += report.issues_fixed
+            if report.issues_found > report.issues_fixed:
+                has_unfixed = True
+        
+        # 批量处理汇总
+        if len(files_to_process) > 1:
+            print(f"\n{'='*60}")
+            print(f"批量处理汇总")
+            print(f"{'='*60}")
+            print(f"处理文件数: {len(files_to_process)}")
+            print(f"总发现问题: {total_issues_found}")
+            print(f"总已修复: {total_issues_fixed}")
+            print(f"{'='*60}")
+        
+        # 返回码: 0=无问题或全部修复, 2=有问题未修复
+        if has_unfixed:
             sys.exit(2)
+        else:
+            sys.exit(0)
             
     except json.JSONDecodeError as e:
         print(f"错误: JSON 解析失败 - {e}")

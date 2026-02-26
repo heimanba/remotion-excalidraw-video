@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+.env
+__pycache__/
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+build
+.playwright-cli
+
+.kiro/
+temp/

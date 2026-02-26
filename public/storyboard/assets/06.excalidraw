@@ -1,0 +1,651 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "bg-rect",
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 800,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#0f172a",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 1,
+          "duration": 800
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "logo-image",
+      "type": "image",
+      "x": 560,
+      "y": 90,
+      "width": 80,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 2,
+          "duration": 2000,
+          "easing": "easeOutBounce",
+          "scale": {
+            "from": 0.3,
+            "to": 1.0
+          },
+          "rotation": {
+            "from": -15,
+            "to": 0
+          },
+          "opacity": {
+            "from": 0,
+            "to": 100
+          }
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "fileId": "qwen-logo",
+      "scale": [1, 1]
+    },
+    {
+      "id": "brand-name",
+      "type": "text",
+      "x": 520,
+      "y": 220,
+      "width": 160,
+      "height": 40,
+      "text": "Qwen Code",
+      "fontSize": 32,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 4,
+          "duration": 900
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "Qwen Code"
+    },
+    {
+      "id": "main-title",
+      "type": "text",
+      "x": 403,
+      "y": 300,
+      "width": 394,
+      "height": 45,
+      "text": "让 AI 成为你的编程搭档",
+      "fontSize": 32,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 5,
+          "duration": 1000
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "让 AI 成为你的编程搭档"
+    },
+    {
+      "id": "code-block-bg",
+      "type": "rectangle",
+      "x": 350,
+      "y": 380,
+      "width": 500,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3,
+        "value": 8
+      },
+      "customData": {
+        "animate": {
+          "order": 6,
+          "duration": 700
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "code-prompt",
+      "type": "text",
+      "x": 370,
+      "y": 398,
+      "width": 10,
+      "height": 24,
+      "text": "$",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "strokeColor": "#10b981",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 7,
+          "duration": 500
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "$"
+    },
+    {
+      "id": "install-command",
+      "type": "text",
+      "x": 400,
+      "y": 398,
+      "width": 336,
+      "height": 24,
+      "text": "npm install -g @qwen-code/qwen-code",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 8,
+          "duration": 1500
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "npm install -g @qwen-code/qwen-code"
+    },
+    {
+      "id": "cta-button-1",
+      "type": "rectangle",
+      "x": 420,
+      "y": 480,
+      "width": 160,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#2563eb",
+      "backgroundColor": "#2563eb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3,
+        "value": 8
+      },
+      "customData": {
+        "animate": {
+          "order": 9,
+          "duration": 800
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "cta-text-1",
+      "type": "text",
+      "x": 440,
+      "y": 493,
+      "width": 120,
+      "height": 24,
+      "text": "快速开始 →",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 10,
+          "duration": 700
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "快速开始 →"
+    },
+    {
+      "id": "cta-button-2",
+      "type": "rectangle",
+      "x": 620,
+      "y": 480,
+      "width": 160,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "roundness": {
+        "type": 3,
+        "value": 8
+      },
+      "customData": {
+        "animate": {
+          "order": 11,
+          "duration": 800
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "cta-text-2",
+      "type": "text",
+      "x": 657,
+      "y": 493,
+      "width": 86,
+      "height": 24,
+      "text": "GitHub ★",
+      "fontSize": 18,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 12,
+          "duration": 700
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "GitHub ★"
+    },
+    {
+      "id": "particle-1",
+      "type": "ellipse",
+      "x": 100,
+      "y": 150,
+      "width": 8,
+      "height": 8,
+      "angle": 0,
+      "strokeColor": "#06b6d4",
+      "backgroundColor": "#06b6d4",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 60,
+      "customData": {
+        "animate": {
+          "order": 13,
+          "duration": 600
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "particle-2",
+      "type": "ellipse",
+      "x": 200,
+      "y": 650,
+      "width": 6,
+      "height": 6,
+      "angle": 0,
+      "strokeColor": "#2563eb",
+      "backgroundColor": "#2563eb",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 50,
+      "customData": {
+        "animate": {
+          "order": 14,
+          "duration": 600
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "particle-3",
+      "type": "ellipse",
+      "x": 950,
+      "y": 200,
+      "width": 10,
+      "height": 10,
+      "angle": 0,
+      "strokeColor": "#f59e0b",
+      "backgroundColor": "#f59e0b",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 40,
+      "customData": {
+        "animate": {
+          "order": 15,
+          "duration": 600
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "particle-4",
+      "type": "ellipse",
+      "x": 1050,
+      "y": 600,
+      "width": 7,
+      "height": 7,
+      "angle": 0,
+      "strokeColor": "#10b981",
+      "backgroundColor": "#10b981",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 55,
+      "customData": {
+        "animate": {
+          "order": 16,
+          "duration": 600
+        }
+      },
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "code-snippet-1",
+      "type": "text",
+      "x": 80,
+      "y": 300,
+      "width": 100,
+      "height": 14,
+      "text": "const ai = new",
+      "fontSize": 14,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 30,
+      "customData": {
+        "animate": {
+          "order": 17,
+          "duration": 600
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "const ai = new"
+    },
+    {
+      "id": "code-snippet-2",
+      "type": "text",
+      "x": 980,
+      "y": 450,
+      "width": 80,
+      "height": 14,
+      "text": "git commit -m",
+      "fontSize": 14,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 25,
+      "customData": {
+        "animate": {
+          "order": 18,
+          "duration": 600
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "git commit -m"
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "x": 476,
+      "y": 580,
+      "width": 249,
+      "height": 20,
+      "text": "一行命令，开启 AI 辅助开发新体验",
+      "fontSize": 14,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "roughness": 0,
+      "opacity": 100,
+      "customData": {
+        "animate": {
+          "order": 19,
+          "duration": 1000
+        }
+      },
+      "angle": 0,
+      "strokeStyle": "solid",
+      "groupIds": [],
+      "seed": 1,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "containerId": null,
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "originalText": "一行命令，开启 AI 辅助开发新体验"
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#0f172a",
+    "gridSize": null,
+    "theme": "dark"
+  },
+  "files": {
+    "qwen-logo": {
+      "mimeType": "image/png",
+      "id": "qwen-logo",
+      "dataURL": "https://qwenlm.github.io/favicon.png",
+      "created": 1640995200000,
+      "lastRetrieved": 1640995200000
+    }
+  }
+}

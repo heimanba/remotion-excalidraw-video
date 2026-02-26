@@ -1,0 +1,146 @@
+[
+  {
+    "text": "作为开发者，你是否被这些困扰？",
+    "startMs": 0,
+    "endMs": 5366,
+    "sceneIndex": 0
+  },
+  {
+    "text": "陌生代码库，无从下手；程序调试，耗时数小时",
+    "startMs": 5366,
+    "endMs": 10732,
+    "sceneIndex": 0
+  },
+  {
+    "text": "现在，有全新方式改变这一切",
+    "startMs": 10732,
+    "endMs": 16098,
+    "sceneIndex": 0
+  },
+  {
+    "text": "Qwen Code，通义千问的智能编程助手",
+    "startMs": 15600,
+    "endMs": 22000,
+    "sceneIndex": 1
+  },
+  {
+    "text": "直接在终端使用，无需切换环境",
+    "startMs": 22000,
+    "endMs": 28400,
+    "sceneIndex": 1
+  },
+  {
+    "text": "一句话，就能理解你的意图",
+    "startMs": 28400,
+    "endMs": 34800,
+    "sceneIndex": 1
+  },
+  {
+    "text": "轻松完成编码任务",
+    "startMs": 34800,
+    "endMs": 41200,
+    "sceneIndex": 1
+  },
+  {
+    "text": "开始使用只需三步",
+    "startMs": 40700,
+    "endMs": 45450,
+    "sceneIndex": 2
+  },
+  {
+    "text": "确保已安装 Node.js 20 以上版本",
+    "startMs": 45450,
+    "endMs": 50200,
+    "sceneIndex": 2
+  },
+  {
+    "text": "全局安装 Qwen Code",
+    "startMs": 50200,
+    "endMs": 54950,
+    "sceneIndex": 2
+  },
+  {
+    "text": "进入项目目录，输入 qwen 即可开始",
+    "startMs": 54950,
+    "endMs": 59700,
+    "sceneIndex": 2
+  },
+  {
+    "text": "Qwen Code 有四大核心能力",
+    "startMs": 59200,
+    "endMs": 63426,
+    "sceneIndex": 3
+  },
+  {
+    "text": "第一，构建功能。根据你的描述，制定计划，编写代码",
+    "startMs": 63426,
+    "endMs": 67652,
+    "sceneIndex": 3
+  },
+  {
+    "text": "第二，调试修复。快速分析错误，自动实施修复",
+    "startMs": 67652,
+    "endMs": 71878,
+    "sceneIndex": 3
+  },
+  {
+    "text": "第三，代码导航。理解项目结构，回答你的问题",
+    "startMs": 71878,
+    "endMs": 76104,
+    "sceneIndex": 3
+  },
+  {
+    "text": "第四，任务自动化。修复 lint 错误，解决合并冲突",
+    "startMs": 76104,
+    "endMs": 80330,
+    "sceneIndex": 3
+  },
+  {
+    "text": "为什么选择 Qwen Code？",
+    "startMs": 79833,
+    "endMs": 84379,
+    "sceneIndex": 4
+  },
+  {
+    "text": "第一，它在终端工作，不打扰现有流程",
+    "startMs": 84379,
+    "endMs": 88925,
+    "sceneIndex": 4
+  },
+  {
+    "text": "第二，它能直接行动。编辑文件，运行命令，创建提交",
+    "startMs": 88925,
+    "endMs": 93471,
+    "sceneIndex": 4
+  },
+  {
+    "text": "第三，它可以与其他工具组合",
+    "startMs": 93471,
+    "endMs": 98017,
+    "sceneIndex": 4
+  },
+  {
+    "text": "比如，把日志传给它来分析",
+    "startMs": 98017,
+    "endMs": 102563,
+    "sceneIndex": 4
+  },
+  {
+    "text": "准备好提升你的开发效率了吗？",
+    "startMs": 102067,
+    "endMs": 105733,
+    "sceneIndex": 5
+  },
+  {
+    "text": "访问官方文档，或直接安装使用",
+    "startMs": 105733,
+    "endMs": 109399,
+    "sceneIndex": 5
+  },
+  {
+    "text": "Qwen Code，让创意更快变成代码",
+    "startMs": 109399,
+    "endMs": 113065,
+    "sceneIndex": 5
+  }
+]

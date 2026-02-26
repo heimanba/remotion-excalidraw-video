@@ -1,0 +1,835 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "bg-rect",
+      "type": "rectangle",
+      "x": 0,
+      "y": 0,
+      "width": 1200,
+      "height": 800,
+      "angle": 0,
+      "strokeColor": "transparent",
+      "backgroundColor": "#0f172a",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "seed": 1001,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": null,
+      "customData": {
+        "animate": {
+          "order": 1
+        }
+      }
+    },
+    {
+      "id": "logo-container",
+      "type": "ellipse",
+      "x": 500,
+      "y": 300,
+      "width": 200,
+      "height": 200,
+      "angle": 0,
+      "strokeColor": "#2563eb",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 4,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "logo-group"
+      ],
+      "seed": 1002,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 2,
+          "duration": 600
+        }
+      }
+    },
+    {
+      "id": "logo-text",
+      "type": "text",
+      "x": 560,
+      "y": 370,
+      "width": 80,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "logo-group"
+      ],
+      "seed": 1003,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Qwen\nCode",
+      "fontSize": 28,
+      "fontFamily": 5,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "Qwen\nCode",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 3,
+          "duration": 400
+        }
+      }
+    },
+    {
+      "id": "card-terminal",
+      "type": "rectangle",
+      "x": 150,
+      "y": 180,
+      "width": 220,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#06b6d4",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-terminal-group"
+      ],
+      "seed": 1004,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 4,
+          "duration": 500
+        }
+      }
+    },
+    {
+      "id": "card-terminal-icon",
+      "type": "rectangle",
+      "x": 170,
+      "y": 205,
+      "width": 40,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#06b6d4",
+      "backgroundColor": "#06b6d4",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-terminal-group"
+      ],
+      "seed": 1005,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 5,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-terminal-title",
+      "type": "text",
+      "x": 225,
+      "y": 195,
+      "width": 97,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-terminal-group"
+      ],
+      "seed": 1006,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "终端原生",
+      "fontSize": 22,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "终端原生",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 6,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-terminal-subtitle",
+      "type": "text",
+      "x": 225,
+      "y": 230,
+      "width": 130,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-terminal-group"
+      ],
+      "seed": 1007,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Terminal Native",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "Terminal Native",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 7,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-ai",
+      "type": "rectangle",
+      "x": 830,
+      "y": 180,
+      "width": 220,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#2563eb",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-ai-group"
+      ],
+      "seed": 1008,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 8,
+          "duration": 500
+        }
+      }
+    },
+    {
+      "id": "card-ai-icon",
+      "type": "ellipse",
+      "x": 850,
+      "y": 205,
+      "width": 40,
+      "height": 50,
+      "angle": 0,
+      "strokeColor": "#2563eb",
+      "backgroundColor": "#2563eb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-ai-group"
+      ],
+      "seed": 1009,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 9,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-ai-title",
+      "type": "text",
+      "x": 905,
+      "y": 195,
+      "width": 88,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-ai-group"
+      ],
+      "seed": 1010,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "AI 驱动",
+      "fontSize": 22,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "AI 驱动",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 10,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-ai-subtitle",
+      "type": "text",
+      "x": 905,
+      "y": 230,
+      "width": 96,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-ai-group"
+      ],
+      "seed": 1011,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "AI Powered",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "AI Powered",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 11,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-action",
+      "type": "rectangle",
+      "x": 150,
+      "y": 520,
+      "width": 220,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#f59e0b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-action-group"
+      ],
+      "seed": 1012,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 12,
+          "duration": 500
+        }
+      }
+    },
+    {
+      "id": "card-action-icon",
+      "type": "diamond",
+      "x": 165,
+      "y": 535,
+      "width": 50,
+      "height": 70,
+      "angle": 0,
+      "strokeColor": "#f59e0b",
+      "backgroundColor": "#f59e0b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-action-group"
+      ],
+      "seed": 1013,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 13,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-action-title",
+      "type": "text",
+      "x": 225,
+      "y": 535,
+      "width": 97,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-action-group"
+      ],
+      "seed": 1014,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "直接执行",
+      "fontSize": 22,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "直接执行",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 14,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-action-subtitle",
+      "type": "text",
+      "x": 225,
+      "y": 570,
+      "width": 130,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-action-group"
+      ],
+      "seed": 1015,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Action Oriented",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "Action Oriented",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 15,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-extensible",
+      "type": "rectangle",
+      "x": 830,
+      "y": 520,
+      "width": 220,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#10b981",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-extensible-group"
+      ],
+      "seed": 1016,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 16,
+          "duration": 500
+        }
+      }
+    },
+    {
+      "id": "card-extensible-icon",
+      "type": "rectangle",
+      "x": 846,
+      "y": 540,
+      "width": 50,
+      "height": 60,
+      "angle": 45,
+      "strokeColor": "#10b981",
+      "backgroundColor": "#10b981",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-extensible-group"
+      ],
+      "seed": 1017,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 17,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-extensible-title",
+      "type": "text",
+      "x": 905,
+      "y": 535,
+      "width": 73,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#f8fafc",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-extensible-group"
+      ],
+      "seed": 1018,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "可扩展",
+      "fontSize": 22,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "可扩展",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 18,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "card-extensible-subtitle",
+      "type": "text",
+      "x": 905,
+      "y": 570,
+      "width": 96,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#94a3b8",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "card-extensible-group"
+      ],
+      "seed": 1019,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "Extensible",
+      "fontSize": 16,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "Extensible",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 19,
+          "duration": 300
+        }
+      }
+    },
+    {
+      "id": "terminal-bg",
+      "type": "rectangle",
+      "x": 350,
+      "y": 680,
+      "width": 500,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e293b",
+      "backgroundColor": "#1e293b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "terminal-group"
+      ],
+      "seed": 1020,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": {
+        "type": 3
+      },
+      "customData": {
+        "animate": {
+          "order": 20,
+          "duration": 500
+        }
+      }
+    },
+    {
+      "id": "terminal-prompt",
+      "type": "text",
+      "x": 370,
+      "y": 705,
+      "width": 156,
+      "height": 30,
+      "angle": 0,
+      "strokeColor": "#10b981",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "terminal-group"
+      ],
+      "seed": 1021,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "text": "$ qwen --help",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "middle",
+      "containerId": null,
+      "originalText": "$ qwen --help",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "boundElements": null,
+      "customData": {
+        "animate": {
+          "order": 21,
+          "duration": 400
+        }
+      }
+    },
+    {
+      "id": "cursor",
+      "type": "rectangle",
+      "x": 550,
+      "y": 710,
+      "width": 10,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#10b981",
+      "backgroundColor": "#10b981",
+      "fillStyle": "solid",
+      "strokeWidth": 0,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "terminal-group"
+      ],
+      "seed": 1022,
+      "version": 1,
+      "isDeleted": false,
+      "updated": 1,
+      "link": null,
+      "locked": false,
+      "boundElements": null,
+      "roundness": null,
+      "customData": {
+        "animate": {
+          "order": 22,
+          "duration": 300
+        }
+      }
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#0f172a"
+  },
+  "files": {}
+}
